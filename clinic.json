@@ -1,0 +1,219 @@
+{
+  "slug": "aarogyam-dental-raebareli",
+  "name": "Aarogyam Dental Clinic",
+  "short_name": "Aarogyam Dental",
+  "brand_mark": "A",
+  "tagline": "Dental Clinic · Raebareli",
+  "city": "Raebareli",
+  "area": "Ratapur, Amawa Road",
+  "state": "Uttar Pradesh",
+  "pincode": "229316",
+  "address": "Dr. Khan Complex, J N Hospital, Amawa Road, behind Naresh Sweets, opposite Om Medical Store, Habibulla Nagar, Ratapur, Raebareli, Uttar Pradesh 229316",
+  "landmark": "Near J N Hospital, opposite Om Medical Store, Amawa Road.",
+  "phone_display": "090768 37176",
+  "phone_tel": "+919076837176",
+  "whatsapp": null,
+  "email": null,
+  "rating": 5.0,
+  "review_count": 622,
+  "five_star_count": 620,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Aarogyam+Dental+Clinic+Raebareli",
+  "maps_embed": null,
+  "site_url": "https://aarogyam-dental-raebareli.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Saturday",
+      "time": "9:30 AM – 8:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "10:00 AM – 4:00 PM"
+    }
+  ],
+  "hours_summary": "Mon–Sat 9:30 AM–8 PM · Sun 10 AM–4 PM",
+  "open_hours": {
+    "0": [
+      [
+        10,
+        16
+      ]
+    ],
+    "1": [
+      [
+        9.5,
+        20
+      ]
+    ],
+    "2": [
+      [
+        9.5,
+        20
+      ]
+    ],
+    "3": [
+      [
+        9.5,
+        20
+      ]
+    ],
+    "4": [
+      [
+        9.5,
+        20
+      ]
+    ],
+    "5": [
+      [
+        9.5,
+        20
+      ]
+    ],
+    "6": [
+      [
+        9.5,
+        20
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Verma",
+    "role": "Dentist, Aarogyam Dental Clinic",
+    "qualifications": null,
+    "bio": [
+      "Patient reviews name Dr. Verma and his team at Aarogyam Dental Clinic, Raebareli, with repeated praise for root canal treatment, surgical extraction and same-day pain relief. His full name and qualifications were not verified from public listings, so they are not claimed here — please confirm on your call.",
+      "Reviews also describe clear explanations before treatment, a neat and clean clinic, and concession mentioned for senior citizens and students. Confirm current fees and concessions directly with the clinic."
+    ],
+    "focus": [
+      "Root Canal Treatment",
+      "Dental Implants",
+      "Crowns & Bridges",
+      "Surgical Extraction"
+    ]
+  },
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "services_listed": [
+    "dental-implants",
+    "root-canal",
+    "braces-aligners",
+    "crowns-bridges",
+    "cosmetic-smile-design",
+    "kids-dentistry",
+    "laser-dentistry",
+    "oral-surgery"
+  ],
+  "facilities": [
+    "Wheelchair-accessible entrance",
+    "Wheelchair-accessible parking",
+    "Appointments recommended"
+  ],
+  "consult_fee": null,
+  "accent": {
+    "accent": "#0e7c86",
+    "accent_d": "#0a5a62",
+    "accent_soft": "#e2f2f3",
+    "ink": "#0a1e22",
+    "ink_2": "#12333a",
+    "glow": "rgba(14,124,134,.22)"
+  },
+  "images": {
+    "hero": "3845624.jpg",
+    "about": "3845125.jpg",
+    "doctor": "4269361.jpg",
+    "gallery": [
+      "3845624.jpg",
+      "3845125.jpg",
+      "4269361.jpg",
+      "3845189.jpg",
+      "3845548.jpg",
+      "4269370.jpg",
+      "6627562.jpg",
+      "6502306.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Painless root canals in *Raebareli*",
+      "implants, braces & kids care"
+    ],
+    "hero_sub": "Aarogyam Dental Clinic on Amawa Road, Ratapur — rated 5.0 from 622 aggregated reviews, known for RCT, implants, crowns, surgical extraction and gentle kids dentistry.",
+    "why_intro": "Why Raebareli patients choose Aarogyam",
+    "why_points": [
+      [
+        "RCT patients praise",
+        "Reviews repeatedly credit Dr. Verma's root canal work with same-day pain relief."
+      ],
+      [
+        "Everything under one roof",
+        "Implants, braces and aligners, crowns, laser surgery and kids care are listed by the clinic."
+      ],
+      [
+        "Explained before treatment",
+        "Patients say procedures and fees are explained clearly before work begins."
+      ],
+      [
+        "Easy to reach",
+        "Dr. Khan Complex near J N Hospital, opposite Om Medical Store on Amawa Road."
+      ]
+    ],
+    "about_intro": "A Ratapur clinic built on word-of-mouth.",
+    "about_paras": [
+      "Aarogyam Dental Clinic sits in Dr. Khan Complex near J N Hospital on Amawa Road, Ratapur, Raebareli. Public listings describe endodontic (RCT), orthodontic braces and clear aligners, fixed teeth with implants, kids dental care, cosmetic dentistry, smile design, painless extraction and laser surgery.",
+      "When checked on 26 December 2026, aggregated reviews showed 5.0 from 622 patients (Justdial showed 5.0 from 694 ratings). Review themes are consistent: painless root canals, smooth surgical extractions, friendly doctors and staff, and a neat, clean clinic.",
+      "Exact treatment prices depend on examination, so they are confirmed at the clinic before treatment — call 090768 37176 to book and confirm Sunday hours."
+    ],
+    "doctor_intro": "Dr. Verma leads care at Aarogyam Dental Clinic, named again and again in patient reviews for root canal treatment and pain relief.",
+    "journey_intro": "From first call to final crown, here is how treatment usually flows at Aarogyam.",
+    "reviews_intro": "Real patient words from public reviews of Aarogyam Dental Clinic.",
+    "location_note": "Find us in Dr. Khan Complex near J N Hospital, behind Naresh Sweets and opposite Om Medical Store, Amawa Road, Ratapur.",
+    "footer_about": "Aarogyam Dental Clinic, Ratapur, Raebareli — RCT, implants, braces, crowns and kids dentistry, rated 5.0 across 622 aggregated reviews (checked 26 Dec 2026).",
+    "cta_title": "Tooth pain? Call *Aarogyam* today",
+    "cta_sub": "Call 090768 37176 to book at Aarogyam Dental Clinic, Amawa Road, Raebareli. Ask about root canal, implant or extraction options and get a clear plan first.",
+    "seo_title": "Aarogyam Dental Clinic Raebareli — RCT, Implants, Braces | 090768 37176",
+    "seo_desc": "Aarogyam Dental Clinic, Ratapur, Raebareli. 5.0 rated (622 reviews). Painless RCT, implants, braces, crowns, kids dentistry. Call 090768 37176."
+  },
+  "reviews": [
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "Dr. Verma and his team is best. My front tooth root canal was done very well. I strongly recommend Dr Verma and his clinic Aarogyam Dental Clinic."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Extraction & Bridge",
+      "text": "Very nice and professional doctors. RCT, extraction and bridge of 6 teeth have been done in a very professional way. The clinic is very neat and clean."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "One of the best clinics in Raebareli. I visited for RCT, my pain subsided same day. Staff is very nice and cooperative."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is Aarogyam Dental Clinic in Raebareli?",
+      "Dr. Khan Complex, J N Hospital, Amawa Road, behind Naresh Sweets, opposite Om Medical Store, Habibulla Nagar, Ratapur, Raebareli 229316."
+    ],
+    [
+      "What are the clinic timings?",
+      "Monday to Saturday 9:30 AM–8:00 PM and Sunday 10:00 AM–4:00 PM as per public listings. Please confirm Sunday hours on call, as one listing shows a shorter Sunday."
+    ],
+    [
+      "Which treatments are listed?",
+      "Root canal treatment, dental implants, crowns and bridges, surgical extraction, kids dental care, braces and clear aligners, cosmetic dentistry, smile design and laser surgery."
+    ],
+    [
+      "How do I book an appointment?",
+      "Call 090768 37176. WhatsApp booking is not verified here, so calling is the surest route."
+    ],
+    [
+      "What is the consultation fee?",
+      "A verified consultation fee was not found in public listings, so please confirm on call. One review mentions concession for senior citizens and students — ask the clinic directly."
+    ]
+  ]
+}
